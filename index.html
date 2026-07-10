@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Phal Menghak – Financial Engineering Student, Data Analyst, and AI Enthusiast based in Cambodia. Portfolio showcasing projects in data analytics, financial modeling, and AI engineering." />
+  <meta name="keywords" content="Phal Menghak, Financial Engineering, Data Analytics, AI, Python, Portfolio, ITC Cambodia" />
+  <meta name="author" content="Phal Menghak" />
+  <meta property="og:title" content="Phal Menghak | Financial Engineering & Data" />
+  <meta property="og:description" content="Portfolio of Phal Menghak – Financial Engineering Student, Data Analyst, AI Enthusiast." />
+  <meta property="og:type" content="website" />
+  <title>Phal Menghak | Financial Engineering & Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light-mode">
+
+  <!-- ======================== LOADING SCREEN ======================== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">PM</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ======================== BACK TO TOP ======================== -->
+  <button id="back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ======================== NAVBAR ======================== -->
+  <header id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Home">
+        <span class="logo-bracket">&lt;</span>PM<span class="logo-bracket">/&gt;</span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="nav-links" role="menubar">
+          <li role="none"><a href="#home"     role="menuitem">Home</a></li>
+          <li role="none"><a href="#about"    role="menuitem">About</a></li>
+          <li role="none"><a href="#skills"   role="menuitem">Skills</a></li>
+          <li role="none"><a href="#experience" role="menuitem">Experience</a></li>
+          <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+          <li role="none"><a href="#education" role="menuitem">Education</a></li>
+          <li role="none"><a href="#certifications" role="menuitem">Certifications</a></li>
+          <li role="none"><a href="#contact"  role="menuitem">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <span class="theme-icon sun">☀️</span>
+          <span class="theme-icon moon">🌙</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== HERO ======================== -->
+    <section id="home" class="hero">
+      <div class="hero-bg">
+        <div class="grid-overlay"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+      <div class="hero-container">
+        <div class="hero-content" data-reveal>
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Available for opportunities
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="hero-name">Phal Menghak</span>
+          </h1>
+          <div class="hero-typing-wrapper">
+            <span class="typing-prefix">I'm a </span>
+            <span id="typed-text" class="typed-text"></span>
+            <span class="cursor">|</span>
+          </div>
+          <p class="hero-bio">
+            Financial Engineering student at ITC Cambodia, building data-driven solutions at the intersection of finance, analytics, and AI.
+          </p>
+          <div class="hero-cta">
+            <a href="#" class="btn btn-primary" download>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Contact Me
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/PHALMenghak" target="_blank" rel="noopener" aria-label="GitHub" class="social-dot">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/phal-menghak-a85477342/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-dot">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="mailto:phalmenghak@example.com" aria-label="Email" class="social-dot">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual" data-reveal data-delay="200">
+          <div class="avatar-ring">
+            <div class="avatar-img">
+              <img src="profile.png" alt="Phal Menghak" style="width:100%;height:100%;object-fit:cover;" />
+                <circle cx="100" cy="100" r="100" fill="url(#avatarGrad)"/>
+                <circle cx="100" cy="82" r="32" fill="rgba(255,255,255,0.15)"/>
+                <ellipse cx="100" cy="155" rx="52" ry="38" fill="rgba(255,255,255,0.15)"/>
+                <defs>
+                  <linearGradient id="avatarGrad" x1="0" y1="0" x2="200" y2="200" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#2563EB"/>
+                    <stop offset="100%" stop-color="#38BDF8"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+          </div>
+          <div class="floating-badge fb-top">
+            <span class="fb-icon">📊</span>
+            <div><strong>Data Analytics</strong><small>Power BI · SQL</small></div>
+          </div>
+          <div class="floating-badge fb-bottom">
+            <span class="fb-icon">🤖</span>
+            <div><strong>AI Engineering</strong><small>LLMs · RAG</small></div>
+          </div>
+          <div class="floating-badge fb-bottom-right">
+            <span class="fb-icon">🤖</span>
+            <div><strong>Data Engineer</strong><small>LLMs · RAG</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ======================== ABOUT ======================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text" data-reveal>
+            <p class="about-lead">
+              I'm a fourth-year <strong>Financial Engineering</strong> student at the <strong>Institute of Technology of Cambodia (ITC)</strong>, on a path that began in Data Science before evolving toward the intersection of finance and technology.
+            </p>
+            <p>
+              My work sits at the junction of quantitative finance, data engineering, and applied AI. I build systems that turn raw data into actionable insight — whether that means modeling bond portfolios, designing real-time data pipelines, or deploying retrieval-augmented AI assistants.
+            </p>
+            <p>
+              When I'm not studying or coding, I mentor junior students in Python and mathematics, believing that teaching is the fastest way to deepen your own understanding.
+            </p>
+            <div class="about-tags">
+              <span class="tag">Data Science</span>
+              <span class="tag">Data Analysis</span>
+              <span class="tag">Financial Modeling</span>
+              <span class="tag">Data Pipelines</span>
+              <span class="tag">AI Engineering</span>
+              <span class="tag">Python</span>
+              <span class="tag">Risk Analysis</span>
+            </div>
+          </div>
+          <div class="about-stats" data-reveal data-delay="150">
+            <div class="stat-card">
+              <div class="stat-number" data-count="8">0</div>
+              <div class="stat-label">Projects Completed</div>
+              <div class="stat-icon">🚀</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="20">0</div>
+              <div class="stat-label">Technologies Learned</div>
+              <div class="stat-icon">⚡</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="5">0</div>
+              <div class="stat-label">Certifications</div>
+              <div class="stat-icon">🎓</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="2">0</div>
+              <div class="stat-label">Years of Experience</div>
+              <div class="stat-icon">📅</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== SKILLS ======================== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">What I Work With</span>
+          <h2 class="section-title">Skills & Technologies</h2>
+        </div>
+        <div class="skills-grid">
+
+          <!-- Programming -->
+          <div class="skill-card" data-reveal>
+            <div class="skill-card-header">
+              <div class="skill-card-icon">💻</div>
+              <h3>Programming</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>Python</span><span class="skill-pct">90%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>SQL</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>JavaScript</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>R</span><span class="skill-pct">65%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Analytics -->
+          <div class="skill-card" data-reveal data-delay="100">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">📊</div>
+              <h3>Data Analytics</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>Pandas</span><span class="skill-pct">88%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>NumPy</span><span class="skill-pct">85%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Power BI</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Excel</span><span class="skill-pct">82%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Financial Engineering -->
+          <div class="skill-card" data-reveal data-delay="200">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">📈</div>
+              <h3>Financial Engineering</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>Bond Pricing</span><span class="skill-pct">80%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Portfolio Analysis</span><span class="skill-pct">78%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Risk Management</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Monte Carlo Sim</span><span class="skill-pct">72%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Engineering -->
+          <div class="skill-card" data-reveal data-delay="100">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">🔧</div>
+              <h3>Data Engineering</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>Apache Kafka</span><span class="skill-pct">72%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Apache Spark</span><span class="skill-pct">68%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="68"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Airflow</span><span class="skill-pct">65%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Data Warehousing</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI & ML -->
+          <div class="skill-card" data-reveal data-delay="200">
+            <div class="skill-card-header">
+              <div class="skill-card-icon">🤖</div>
+              <h3>AI & Machine Learning</h3>
+            </div>
+            <div class="skill-list">
+              <div class="skill-item">
+                <div class="skill-info"><span>Scikit-Learn</span><span class="skill-pct">82%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>TensorFlow</span><span class="skill-pct">70%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>LLMs</span><span class="skill-pct">75%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>RAG Systems</span><span class="skill-pct">73%</span></div>
+                <div class="skill-bar"><div class="skill-fill" data-width="73"></div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== EXPERIENCE ======================== -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Where I've Worked</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div class="timeline">
+
+          <div class="timeline-item" data-reveal>
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Mathematics Tutor</h3>
+                  <p class="timeline-org">Part-time · Private Tutoring</p>
+                </div>
+                <span class="timeline-period">2022 – Present</span>
+              </div>
+              <ul class="timeline-details">
+                <li>Taught high school mathematics including calculus, algebra, and statistics to students of varying skill levels</li>
+                <li>Improved average student exam performance through personalized lesson plans and targeted practice sessions</li>
+                <li>Created structured learning materials — worksheets, summary sheets, and practice sets — used by over 30 students</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Teaching</span><span>Mathematics</span><span>Curriculum Design</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal data-delay="100">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3>Volunteer Python Instructor</h3>
+                  <p class="timeline-org">Volunteer · ITC Student Community</p>
+                </div>
+                <span class="timeline-period">2023 – Present</span>
+              </div>
+              <ul class="timeline-details">
+                <li>Taught Python programming fundamentals — data types, control flow, functions, and file I/O — to incoming students</li>
+                <li>Mentored junior students through hands-on projects in data analysis and automation</li>
+                <li>Organized and conducted workshops covering pandas, NumPy, and introductory machine learning concepts</li>
+              </ul>
+              <div class="timeline-tags">
+                <span>Python</span>
+                <span>Mentorship</span>
+                <span>Workshop Facilitation</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROJECTS ======================== -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">What I've Built</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card" data-reveal>
+            <div class="project-img project-img-1">
+              <img src="/Image/stock_pipeline.png" alt="Real-Time Crypto Data Pipeline dashboard screenshot" loading="lazy"/>
+              <div class="project-overlay">
+                <span class="project-category">Data Engineering</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Real-Time Crypto Data Pipeline</h3>
+              <p>End-to-end streaming pipeline ingesting live cryptocurrency data via Kafka, processing with Spark Streaming, and storing in a SQL warehouse for analytics dashboards.</p>
+              <div class="project-tech">
+                <span>Kafka</span>
+                <span>Spark Streaming</span>
+                <span>Python</span>
+                <span>SQL</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/PHALMenghak/Real-time-Data-Steaming" class="btn-sm btn-ghost" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn-sm btn-primary-sm" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal data-delay="100">
+            <div class="project-img project-img-2">
+              <img src="/Image/bond_pricing.png" alt="Bond Portfolio Risk Analysis dashboard screenshot" loading="lazy"/>
+              <div class="project-overlay">
+                <span class="project-category">Financial Engineering</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Bond Portfolio Risk Analysis</h3>
+              <p>Quantitative analysis tool for bond portfolio management featuring duration, convexity, VaR calculations, and Monte Carlo simulation for stress testing under various yield curve scenarios.</p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>Financial Modeling</span>
+                <span>Data Analysis</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn-sm btn-ghost" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn-sm btn-primary-sm" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal data-delay="200">
+            <div class="project-img project-img-3">
+              <img src="/Image/sale_dashboard.png" alt="Sales Analytics Dashboard screenshot" loading="lazy"/>
+              <div class="project-overlay">
+                <span class="project-category">Data Analytics</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Sales Analytics Dashboard</h3>
+              <p>Interactive Power BI dashboard for retail sales performance analysis with SQL-powered data transformations, KPI tracking, and dynamic filtering for regional and product-level breakdowns.</p>
+              <div class="project-tech">
+                <span>Power BI</span>
+                <span>SQL</span>
+                <span>Excel</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn-sm btn-ghost" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn-sm btn-primary-sm" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal data-delay="300">
+            <div class="project-img project-img-4">
+              <div class="project-overlay">
+                <span class="project-category">AI Engineering</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AI Chatbot with RAG</h3>
+              <p>Retrieval-Augmented Generation chatbot that answers domain-specific questions by querying a vector database of embedded documents before generating contextually accurate responses via OpenAI API.</p>
+              <div class="project-tech">
+                <span>Python</span>
+                <span>OpenAI API</span>
+                <span>Vector Database</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="btn-sm btn-ghost" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                  GitHub
+                </a>
+                <a href="#" class="btn-sm btn-primary-sm" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== EDUCATION ======================== -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="edu-card" data-reveal>
+          <div class="edu-logo">ITC</div>
+          <div class="edu-info">
+            <div class="edu-header">
+              <div>
+                <h3>Bachelor of Financial Engineering</h3>
+                <p class="edu-school">Institute of Technology of Cambodia (ITC)</p>
+              </div>
+              <span class="edu-period">2021 – 2027</span>
+            </div>
+            <p class="edu-desc">
+              Specializing in quantitative finance, stochastic calculus, and computational methods for financial modeling. Core coursework includes derivatives pricing, portfolio optimization, risk management, econometrics, and applied machine learning for finance.
+            </p>
+            <div class="edu-highlights">
+              <div class="edu-highlight">
+                <span class="highlight-icon">📍</span>
+                <span>Phnom Penh, Cambodia</span>
+              </div>
+              <div class="edu-highlight">
+                <span class="highlight-icon">🎓</span>
+                <span>Expected Graduation: 2027</span>
+              </div>
+              <div class="edu-highlight">
+                <span class="highlight-icon">📚</span>
+                <span>Financial Engineering · Data Science</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CERTIFICATIONS ======================== -->
+    <section id="certifications" class="section certs-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+        <div class="certs-grid">
+
+          <div class="cert-card" data-reveal>
+            <div class="cert-icon">🐍</div>
+            <div class="cert-body">
+              <h4>Python for Data Science</h4>
+              <p>IBM / Coursera</p>
+              <span class="cert-badge">Data Science</span>
+            </div>
+          </div>
+
+          <div class="cert-card" data-reveal data-delay="80">
+            <div class="cert-icon">📊</div>
+            <div class="cert-body">
+              <h4>Google Data Analytics</h4>
+              <p>Google / Coursera</p>
+              <span class="cert-badge">Analytics</span>
+            </div>
+          </div>
+
+          <div class="cert-card" data-reveal data-delay="160">
+            <div class="cert-icon">🤖</div>
+            <div class="cert-body">
+              <h4>Machine Learning Specialization</h4>
+              <p>DeepLearning.AI / Coursera</p>
+              <span class="cert-badge">AI / ML</span>
+            </div>
+          </div>
+
+          <div class="cert-card" data-reveal data-delay="240">
+            <div class="cert-icon">⚡</div>
+            <div class="cert-body">
+              <h4>Apache Kafka Fundamentals</h4>
+              <p>Confluent</p>
+              <span class="cert-badge">Data Engineering</span>
+            </div>
+          </div>
+
+          <div class="cert-card" data-reveal data-delay="320">
+            <div class="cert-icon">📈</div>
+            <div class="cert-body">
+              <h4>Financial Markets</h4>
+              <p>Yale / Coursera</p>
+              <span class="cert-badge">Finance</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== CONTACT ======================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal>
+            <h3>Let's build something together</h3>
+            <p>Whether it's a data engineering challenge, a financial modeling project, or an AI application — I'm always interested in meaningful collaborations. Reach out anytime.</p>
+            <div class="contact-links">
+              <a href="mailto:menghakphal4@gmail.com" class="contact-link">
+                <div class="contact-link-icon">📧</div>
+                <div>
+                  <strong>Email</strong>
+                  <span>menghakphal4@gmail.com</span>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/phal-menghak-a85477342/" target="_blank" rel="noopener" class="contact-link">
+                <div class="contact-link-icon">💼</div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/phalmenghak</span>
+                </div>
+              </a>
+              <a href="https://github.com/PHALMenghak" target="_blank" rel="noopener" class="contact-link">
+                <div class="contact-link-icon">🐱</div>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/PHALMenghak</span>
+                </div>
+              </a>
+              <a href="https://www.facebook.com/P.MengHak14/" target="_blank" rel="noopener" class="contact-link">
+                <div class="contact-link-icon">📘</div>
+                <div>
+                  <strong>Facebook</strong>
+                  <span>facebook.com/phalmenghak</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" data-reveal data-delay="150" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required autocomplete="name" />
+              <span class="form-error" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+              <span class="form-error" id="email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+              <span class="form-error" id="subject-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea…" required></textarea>
+              <span class="form-error" id="message-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span id="submit-text">Send Message</span>
+              <span id="submit-spinner" class="spinner hidden"></span>
+            </button>
+            <div id="form-success" class="form-success hidden">
+              ✅ Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-bracket">&lt;</span>PM<span class="logo-bracket">/&gt;</span>
+        </div>
+        <p class="footer-copy">© 2025 Phal Menghak. Built with passion and code.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:phalmenghak@example.com" aria-label="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
